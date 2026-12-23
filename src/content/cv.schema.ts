@@ -9,6 +9,7 @@ const experienceEntry = z.object({
   role: z.string(),
   period: z.string(),
   location: z.string(),
+  stack: z.array(z.string()).optional(),
   highlights: z.array(highlightEntry),
 });
 
@@ -103,6 +104,7 @@ export const cvSchema = z.object({
     toggleTheme: z.string(),
     scrollToTop: z.string(),
     skipToContent: z.string(),
+    stackLabel: z.string(),
     githubActivity: z.string(),
     gitlabActivity: z.string(),
     cookieConsent: z.object({

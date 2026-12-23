@@ -9,21 +9,39 @@
     {
       "company": "Flexibleplaces",
       "url": "https://fxpsolutions.com/es/",
-      "role": "Software Developer",
+      "role": "Senior Software Developer",
       "period": "Gener 2024 – Actualitat",
       "location": "Madrid, Espanya (híbrid)",
+      "stack": ["Node.js", "NestJS", "Angular", "TypeScript", "MongoDB (Atlas)", "JavaScript", "HTML5", "CSS3/SASS", "TailwindCSS", "Google Maps", "OpenStreetMap", "AWS", "Docker", "CI", "GitHub/GitLab", "Grafana", "GA4", "Google Search Console", "Claude", "MCP"],
       "highlights": [
         [{ "text": "Desenvolupament de la plataforma de gestió d'espais i reserves de Flexibleplaces, utilitzada per més de 175 espais de marques com Carmila, Ingka i Cushman & Wakefield en 8 països (Espanya, Portugal, França, Itàlia, Xile, Polònia, Suècia i Txèquia).", "url": "https://flexibleplaces.fxpsolutions.com" }],
         "Vaig automatitzar el procés de reserves (leasing) entre marques i ubicacions, eliminant la coordinació manual entre equips.",
-        ["Vaig gestionar l'analítica web i el SEO del lloc ", { "text": "fxpsolutions.com", "url": "https://fxpsolutions.com/es/" }, " i de la plataforma ", { "text": "flexibleplaces.fxpsolutions.com", "url": "https://flexibleplaces.fxpsolutions.com" }, "."]
+        ["Vaig gestionar l'analítica web i el SEO del lloc ", { "text": "fxpsolutions.com", "url": "https://fxpsolutions.com/es/" }, " i de la plataforma ", { "text": "flexibleplaces.fxpsolutions.com", "url": "https://flexibleplaces.fxpsolutions.com" }, "."],
+        "Vaig desenvolupar connectors MCP i l'agent d'IA FlexIA, i vaig incorporar assistents d'IA (Claude, ChatGPT, OpenCode) al flux de desenvolupament."
+      ]
+    },
+    {
+      "company": "Projectes personals",
+      "role": "Forward Deployed Engineer",
+      "period": "2025 – Actualitat",
+      "location": "Remot",
+      "stack": ["JavaScript", "TypeScript", "Astro", "React", "Tauri", "Swift/SwiftUI", "TailwindCSS", "PWA", "Cloudflare Workers/Pages", "GitHub Pages"],
+      "highlights": [
+        [{ "text": "¡Al Castillo!", "url": "https://al-castillo.pages.dev/" }, ": sis jocs web per a infants que encara no llegeixen (laberint, puzles, memòria i més), com a PWA sense dependències que funciona sense connexió i sincronitza el progrés a Cloudflare."],
+        [{ "text": "PasteFlow", "url": "https://driveaux.gumroad.com/l/pasteflow-app" }, ": gestor de porta-retalls per a macOS, desenvolupat amb Tauri i React."],
+        [{ "text": "Fidget", "url": "https://driveaux.gumroad.com/l/fidget" }, ": app nativa de macOS (Swift/SwiftUI) que manté l'equip despert i les sessions remotes actives durant desplegaments llargs."],
+        [{ "text": "QuickFile", "url": "https://driveaux.gumroad.com/l/quickfile" }, ": app nativa de macOS (Swift/SwiftUI) que afegeix accions ràpides al menú contextual del Finder (copiar, moure o duplicar aquí, fitxer nou)."],
+        "Aquest CV: lloc estàtic amb Astro i TailwindCSS, localitzat en 6 idiomes i desplegat a Cloudflare Workers i GitHub Pages.",
+        "Web d'invitació per a un aniversari familiar."
       ]
     },
     {
       "company": "Flexibleplaces",
       "url": "https://fxpsolutions.com/es/",
-      "role": "Software Developer (freelance)",
+      "role": "Senior Software Developer (freelance)",
       "period": "Juny 2022 – Gener 2024",
       "location": "Remot",
+      "stack": ["Node.js", "NestJS", "Angular", "TypeScript", "MongoDB", "JavaScript", "HTML5", "CSS3/SASS", "TailwindCSS", "Mapbox", "Google Maps", "OpenStreetMap", "Docker", "GitHub/GitLab"],
       "highlights": [
         "Col·laboració remota com a desenvolupador independent abans d'incorporar-me a jornada completa.",
         "Vaig redissenyar el mapa geoespacial d'espais i ubicacions (Mapbox), incorporant la cerca per país i ciutat, i el recompte d'espais en temps real.",
@@ -37,6 +55,7 @@
       "role": "Senior Software Developer — Especialista B en Ciències Informàtiques",
       "period": "Setembre 2017 – Gener 2024",
       "location": "L'Havana, Cuba (compaginat)",
+      "stack": ["PHP", "Laravel", "WordPress", "Java", "JavaScript", "TypeScript", "HTML5", "CSS3/SASS", "TailwindCSS", "Bootstrap", "MySQL/MariaDB", "PostgreSQL", "Docker", "GitLab/GitHub", "CI"],
       "highlights": [
         "Desenvolupador de programari, Gestor de la Configuració i Cap del Comitè d'Arquitectura.",
         "Sistema de Control de Béns Patrimonials per a totes les entitats (principalment museus) de l'Oficina de l'Historiador de l'Havana: va automatitzar la gestió de préstecs, trasllats i restauracions per a un equip de 3 persones.",
@@ -49,6 +68,7 @@
       "role": "CEO i Freelance Software Engineer",
       "period": "Febrer 2016 – Novembre 2022",
       "location": "Cuba (compaginat)",
+      "stack": ["Java", "JavaFX", "C#", "ASP.NET MVC (Razor)", "WinForms", "PHP", "Laravel", "Node.js", "TypeScript", "Vue.js", "Angular", "ExtJS", "HTML5", "CSS3/SASS", "Bootstrap", "TailwindCSS", "MySQL/MariaDB", "PostgreSQL", "Docker"],
       "highlights": [
         "CEO i líder tècnic d'un equip de fins a 5 desenvolupadors autònoms (començant amb 2), dedicat a l'anàlisi, disseny i implementació de programari de gestió per a persones físiques i jurídiques a Cuba.",
         "Creador de Future Framework, plataforma web modular registrada al CENDA i utilitzada com a base per a almenys 4 sistemes en producció: CMI Perdurit, FutureTrans, la gestió de la Cooperativa TaxiRutero2 i l'arxiu digital de l'Acadèmia San Alejandro (SARSA)."
@@ -56,9 +76,10 @@
     },
     {
       "company": "Nemexo",
-      "role": "Software Developer (jornada parcial)",
+      "role": "Senior Software Developer (jornada parcial)",
       "period": "Març 2020 – Juliol 2021",
       "location": "L'Havana, Cuba (compaginat)",
+      "stack": ["PHP", "Laravel", "PostgreSQL", "Node.js", "TypeScript", "JavaScript", "jQuery UI", "TailwindCSS"],
       "highlights": ["Desenvolupament d'un sistema de planificació com a part d'un equip de 7 persones, orientat a millorar processos de negoci."]
     },
     {
@@ -67,6 +88,7 @@
       "role": "Full Stack Developer",
       "period": "Agost 2012 – Agost 2016",
       "location": "Cuba",
+      "stack": ["PHP", "Symfony", "Java", "PostgreSQL", "PostGIS", "ExtJS", "JavaScript", "jQuery", "HTML", "CSS", "XML", "SAML", "API REST", "Drupal", "Joomla", "Subversion", "Redmine", "Comptabilitat financera"],
       "highlights": [
         "Analista, arquitecte i desenvolupador de l'ERP DISTRA (gestió comptable-financera) per a una empresa de més de 500 treballadors; vaig redissenyar completament el mòdul de comptabilitat general.",
         "Vaig crear una calculadora comptable personalitzada per resoldre i calcular estats financers, implementant l'algorisme de notació polonesa inversa sobre el nomenclador de comptes.",
@@ -133,6 +155,7 @@
     "toggleTheme": "Canviar tema",
     "scrollToTop": "Tornar amunt",
     "skipToContent": "Saltar al contingut",
+    "stackLabel": "Tecnologies",
     "githubActivity": "211 contribucions a GitHub l'últim any",
     "gitlabActivity": "3.753 contribucions històriques a GitLab",
     "cookieConsent": { "message": "Utilitzem cookies analítiques per entendre com s'utilitza aquest lloc. Les acceptes?", "accept": "Acceptar", "reject": "Rebutjar" },

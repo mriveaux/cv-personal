@@ -9,21 +9,39 @@
     {
       "company": "Flexibleplaces",
       "url": "https://fxpsolutions.com/es/",
-      "role": "Software Developer",
+      "role": "Senior Software Developer",
       "period": "January 2024 – Present",
       "location": "Madrid, Spain (hybrid)",
+      "stack": ["Node.js", "NestJS", "Angular", "TypeScript", "MongoDB (Atlas)", "JavaScript", "HTML5", "CSS3/SASS", "TailwindCSS", "Google Maps", "OpenStreetMap", "AWS", "Docker", "CI", "GitHub/GitLab", "Grafana", "GA4", "Google Search Console", "Claude", "MCP"],
       "highlights": [
         [{ "text": "Development of Flexibleplaces' space management and booking platform, used by 175+ spaces for brands like Carmila, Ingka, and Cushman & Wakefield across 8 countries (Spain, Portugal, France, Italy, Chile, Poland, Sweden, and Czechia).", "url": "https://flexibleplaces.fxpsolutions.com" }],
         "Automated the leasing/booking process between brands and locations, removing manual coordination between teams.",
-        ["Managed web analytics and SEO for ", { "text": "fxpsolutions.com", "url": "https://fxpsolutions.com/es/" }, " and the ", { "text": "flexibleplaces.fxpsolutions.com", "url": "https://flexibleplaces.fxpsolutions.com" }, " platform."]
+        ["Managed web analytics and SEO for ", { "text": "fxpsolutions.com", "url": "https://fxpsolutions.com/es/" }, " and the ", { "text": "flexibleplaces.fxpsolutions.com", "url": "https://flexibleplaces.fxpsolutions.com" }, " platform."],
+        "Built MCP connectors and the FlexIA AI agent, and brought AI assistants (Claude, ChatGPT, OpenCode) into the development workflow."
+      ]
+    },
+    {
+      "company": "Personal projects",
+      "role": "Forward Deployed Engineer",
+      "period": "2025 – Present",
+      "location": "Remote",
+      "stack": ["JavaScript", "TypeScript", "Astro", "React", "Tauri", "Swift/SwiftUI", "TailwindCSS", "PWA", "Cloudflare Workers/Pages", "GitHub Pages"],
+      "highlights": [
+        [{ "text": "¡Al Castillo!", "url": "https://al-castillo.pages.dev/" }, ": six web games for pre-reading children (maze, puzzles, memory and more), built as a dependency-free PWA that works offline and syncs progress on Cloudflare."],
+        [{ "text": "PasteFlow", "url": "https://driveaux.gumroad.com/l/pasteflow-app" }, ": clipboard manager for macOS, built with Tauri and React."],
+        [{ "text": "Fidget", "url": "https://driveaux.gumroad.com/l/fidget" }, ": native macOS app (Swift/SwiftUI) that keeps the machine awake and remote sessions alive during long deployments."],
+        [{ "text": "QuickFile", "url": "https://driveaux.gumroad.com/l/quickfile" }, ": native macOS app (Swift/SwiftUI) that adds quick actions to Finder's context menu (copy, move or duplicate here, new file)."],
+        "This CV: static site built with Astro and TailwindCSS, localized into 6 languages and deployed to Cloudflare Workers and GitHub Pages.",
+        "Invitation website for a family birthday."
       ]
     },
     {
       "company": "Flexibleplaces",
       "url": "https://fxpsolutions.com/es/",
-      "role": "Software Developer (freelance)",
+      "role": "Senior Software Developer (freelance)",
       "period": "June 2022 – January 2024",
       "location": "Remote",
+      "stack": ["Node.js", "NestJS", "Angular", "TypeScript", "MongoDB", "JavaScript", "HTML5", "CSS3/SASS", "TailwindCSS", "Mapbox", "Google Maps", "OpenStreetMap", "Docker", "GitHub/GitLab"],
       "highlights": [
         "Remote collaboration as an independent developer before joining full-time.",
         "Redesigned the geospatial map (Mapbox) of spaces and locations, adding search by country and city, and real-time space counts.",
@@ -37,6 +55,7 @@
       "role": "Senior Software Developer — Grade B Computer Science Specialist",
       "period": "September 2017 – January 2024",
       "location": "Havana, Cuba (concurrent)",
+      "stack": ["PHP", "Laravel", "WordPress", "Java", "JavaScript", "TypeScript", "HTML5", "CSS3/SASS", "TailwindCSS", "Bootstrap", "MySQL/MariaDB", "PostgreSQL", "Docker", "GitLab/GitHub", "CI"],
       "highlights": [
         "Software developer, Configuration Manager, and Head of the Architecture Committee.",
         "Asset Management Control System for every entity (mainly museums) under the Office of the Historian of Havana: automated loan, transfer, and restoration workflows for a team of 3.",
@@ -49,6 +68,7 @@
       "role": "CEO and Freelance Software Engineer",
       "period": "February 2016 – November 2022",
       "location": "Cuba (concurrent)",
+      "stack": ["Java", "JavaFX", "C#", "ASP.NET MVC (Razor)", "WinForms", "PHP", "Laravel", "Node.js", "TypeScript", "Vue.js", "Angular", "ExtJS", "HTML5", "CSS3/SASS", "Bootstrap", "TailwindCSS", "MySQL/MariaDB", "PostgreSQL", "Docker"],
       "highlights": [
         "CEO and technical lead of a team of up to 5 freelance developers (starting with 2), focused on analysis, design, and implementation of management software for individuals and businesses in Cuba.",
         "Creator of Future Framework, a modular web platform registered with CENDA and used as the base for at least 4 production systems: CMI Perdurit, FutureTrans, the Cooperativa TaxiRutero2 management system, and the digital archive of the San Alejandro Academy (SARSA)."
@@ -56,9 +76,10 @@
     },
     {
       "company": "Nemexo",
-      "role": "Software Developer (part-time)",
+      "role": "Senior Software Developer (part-time)",
       "period": "March 2020 – July 2021",
       "location": "Havana, Cuba (concurrent)",
+      "stack": ["PHP", "Laravel", "PostgreSQL", "Node.js", "TypeScript", "JavaScript", "jQuery UI", "TailwindCSS"],
       "highlights": ["Developed a planning system as part of a team of 7, aimed at improving business processes."]
     },
     {
@@ -67,6 +88,7 @@
       "role": "Full Stack Developer",
       "period": "August 2012 – August 2016",
       "location": "Cuba",
+      "stack": ["PHP", "Symfony", "Java", "PostgreSQL", "PostGIS", "ExtJS", "JavaScript", "jQuery", "HTML", "CSS", "XML", "SAML", "REST API", "Drupal", "Joomla", "Subversion", "Redmine", "Financial accounting"],
       "highlights": [
         "Analyst, architect, and developer of the DISTRA ERP (accounting and financial management) for a company with 500+ employees; fully redesigned the general accounting module.",
         "Built a custom accounting calculator to solve and compute financial statements, implementing the Reverse Polish Notation algorithm over the chart of accounts.",
@@ -133,6 +155,7 @@
     "toggleTheme": "Toggle theme",
     "scrollToTop": "Back to top",
     "skipToContent": "Skip to content",
+    "stackLabel": "Tech stack",
     "githubActivity": "211 GitHub contributions in the past year",
     "gitlabActivity": "3,753 historical GitLab contributions",
     "cookieConsent": { "message": "We use analytics cookies to understand how this site is used. Do you accept them?", "accept": "Accept", "reject": "Reject" },
