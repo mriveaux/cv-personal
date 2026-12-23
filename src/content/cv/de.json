@@ -1,10 +1,10 @@
 {
   "hero": {
     "name": "Miguel Díaz Riveaux",
-    "title": "Software Engineer",
+    "title": "Software Engineer · Forward Deployed Engineer",
     "location": "Madrid, Spanien"
   },
-  "about": "Mit mehr als einem Jahrzehnt Erfahrung in der Technologiebranche habe ich mich auf die Entwicklung maßgeschneiderter Software spezialisiert, die die betriebliche Effizienz steigert. Ich habe Projekte zur Implementierung von Managementsystemen (ERP, CRM) sowie die Entwicklung von Webplattformen geleitet und dabei stets Ergebnisse erzielt, die den Zielen der Kunden entsprechen. Mein autodidaktischer Ansatz und mein Engagement für kontinuierliche Verbesserung haben es mir ermöglicht, stets über die neuesten Technologietrends informiert zu bleiben. Während mehr als 5 Jahren als Freelancer in Kuba habe ich mit lokalen Unternehmen zusammengearbeitet, um Schlüsselprozesse in Bereichen wie Buchhaltung, Lagerhaltung, Logistik und Personalwesen zu digitalisieren. Ich glaube fest an Teamarbeit, technische Disziplin und die Lieferung von echtem Mehrwert in jedem Projekt.",
+  "about": "Mit mehr als einem Jahrzehnt Erfahrung in der Technologiebranche habe ich mich auf die Entwicklung maßgeschneiderter Software spezialisiert, die die betriebliche Effizienz steigert. Ich habe Projekte zur Implementierung von Managementsystemen (ERP, CRM) sowie die Entwicklung von Webplattformen geleitet und dabei stets Ergebnisse erzielt, die den Zielen der Kunden entsprechen. Mein autodidaktischer Ansatz und mein Engagement für kontinuierliche Verbesserung haben es mir ermöglicht, stets über die neuesten Technologietrends informiert zu bleiben. Während mehr als 5 Jahren als Freelancer in Kuba habe ich mit lokalen Unternehmen zusammengearbeitet, um Schlüsselprozesse in Bereichen wie Buchhaltung, Lagerhaltung, Logistik und Personalwesen zu digitalisieren. Heute entspricht meine Arbeit weitgehend dem Profil eines Forward Deployed Engineer: Ich passe die Plattform von Flexibleplaces an die Bedürfnisse von Marken in 8 Ländern an und entwickle KI-Agenten und MCP-Konnektoren. Ich glaube fest an Teamarbeit, technische Disziplin und die Lieferung von echtem Mehrwert in jedem Projekt.",
   "experience": [
     {
       "company": "Flexibleplaces",
@@ -22,7 +22,7 @@
     },
     {
       "company": "Persönliche Projekte",
-      "role": "Forward Deployed Engineer",
+      "role": "Indie Developer",
       "period": "2025 – Heute",
       "location": "Remote",
       "stack": ["JavaScript", "TypeScript", "Astro", "React", "Tauri", "Swift/SwiftUI", "TailwindCSS", "PWA", "Cloudflare Workers/Pages", "GitHub Pages"],

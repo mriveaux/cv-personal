@@ -1,10 +1,10 @@
 {
   "hero": {
     "name": "Miguel Díaz Riveaux",
-    "title": "Software Engineer",
+    "title": "Software Engineer · Forward Deployed Engineer",
     "location": "Madrid, Espanya"
   },
-  "about": "Amb més d'una dècada d'experiència en el sector tecnològic, em especialitzo en el desenvolupament de programari a mida que impulsa l'eficiència operativa. He liderat projectes d'implementació de sistemes de gestió (ERP, CRM), així com el desenvolupament de plataformes web, obtenint sempre resultats alineats amb els objectius del client. El meu enfocament autodidacta i el meu compromís amb la millora contínua m'han permès mantenir-me actualitzat en les últimes tendències tecnològiques. Durant més de 5 anys com a freelance a Cuba, vaig col·laborar amb empreses locals per digitalitzar processos clau en àrees com comptabilitat, inventaris, logística i recursos humans. Crec fermament en el treball en equip, la disciplina tècnica i el lliurament de valor real en cada projecte.",
+  "about": "Amb més d'una dècada d'experiència en el sector tecnològic, em especialitzo en el desenvolupament de programari a mida que impulsa l'eficiència operativa. He liderat projectes d'implementació de sistemes de gestió (ERP, CRM), així com el desenvolupament de plataformes web, obtenint sempre resultats alineats amb els objectius del client. El meu enfocament autodidacta i el meu compromís amb la millora contínua m'han permès mantenir-me actualitzat en les últimes tendències tecnològiques. Durant més de 5 anys com a freelance a Cuba, vaig col·laborar amb empreses locals per digitalitzar processos clau en àrees com comptabilitat, inventaris, logística i recursos humans. Avui la meva feina s'acosta al perfil de Forward Deployed Engineer: adapto la plataforma de Flexibleplaces a les necessitats de marques en 8 països i desenvolupo agents d'IA i connectors MCP. Crec fermament en el treball en equip, la disciplina tècnica i el lliurament de valor real en cada projecte.",
   "experience": [
     {
       "company": "Flexibleplaces",
@@ -22,7 +22,7 @@
     },
     {
       "company": "Projectes personals",
-      "role": "Forward Deployed Engineer",
+      "role": "Indie Developer",
       "period": "2025 – Actualitat",
       "location": "Remot",
       "stack": ["JavaScript", "TypeScript", "Astro", "React", "Tauri", "Swift/SwiftUI", "TailwindCSS", "PWA", "Cloudflare Workers/Pages", "GitHub Pages"],
