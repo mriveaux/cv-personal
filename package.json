@@ -1,6 +1,6 @@
 {
   "name": "cv-personal",
-  "version": "1.0.34",
+  "version": "1.0.35",
   "description": "",
   "packageManager": "pnpm@9.0.0",
   "scripts": {
