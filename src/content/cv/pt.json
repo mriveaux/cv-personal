@@ -32,7 +32,7 @@
         [{ "text": "Fidget", "url": "https://driveaux.gumroad.com/l/fidget" }, ": app nativo para macOS (Swift/SwiftUI) que mantém o computador ativo e as sessões remotas abertas durante deploys longos."],
         [{ "text": "QuickFile", "url": "https://driveaux.gumroad.com/l/quickfile" }, ": app nativo para macOS (Swift/SwiftUI) que adiciona ações rápidas ao menu de contexto do Finder (copiar, mover ou duplicar aqui, novo arquivo)."],
         "Este CV: site estático com Astro e TailwindCSS, localizado em 6 idiomas e publicado na Cloudflare Workers e no GitHub Pages.",
-        "Site de convite para um aniversário em família."
+        [{ "text": "Site de convite", "url": "https://dafne-cumple-4.netlify.app/" }, " para um aniversário em família."]
       ]
     },
     {

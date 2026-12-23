@@ -32,7 +32,7 @@
         [{ "text": "Fidget", "url": "https://driveaux.gumroad.com/l/fidget" }, ": native macOS app (Swift/SwiftUI) that keeps the machine awake and remote sessions alive during long deployments."],
         [{ "text": "QuickFile", "url": "https://driveaux.gumroad.com/l/quickfile" }, ": native macOS app (Swift/SwiftUI) that adds quick actions to Finder's context menu (copy, move or duplicate here, new file)."],
         "This CV: static site built with Astro and TailwindCSS, localized into 6 languages and deployed to Cloudflare Workers and GitHub Pages.",
-        "Invitation website for a family birthday."
+        [{ "text": "Invitation website", "url": "https://dafne-cumple-4.netlify.app/" }, " for a family birthday."]
       ]
     },
     {
