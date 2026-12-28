@@ -2,6 +2,11 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Keeps section titles below the sticky header; Header.astro sets the exact height. */
+html {
+  scroll-padding-top: 4.5rem;
+}
+
 @media (prefers-reduced-motion: no-preference) {
   html {
     scroll-behavior: smooth;
@@ -9,11 +14,11 @@
 }
 
 .lang-dot-partial {
-  background: linear-gradient(90deg, #6366f1 var(--fill, 50%), rgb(226 232 240) var(--fill, 50%));
+  background: linear-gradient(90deg, rgb(var(--accent-500)) var(--fill, 50%), rgb(226 232 240) var(--fill, 50%));
 }
 
 .dark .lang-dot-partial {
-  background: linear-gradient(90deg, #818cf8 var(--fill, 50%), rgb(51 65 85) var(--fill, 50%));
+  background: linear-gradient(90deg, rgb(var(--accent-400)) var(--fill, 50%), rgb(51 65 85) var(--fill, 50%));
 }
 
 #scroll-progress {
@@ -23,7 +28,7 @@
   z-index: 50;
   height: 3px;
   width: 0%;
-  background-image: linear-gradient(to right, #6366f1, #8b5cf6);
+  background-image: linear-gradient(to right, rgb(var(--accent-500)), rgb(var(--accent2-500)));
 }
 
 .reveal {
@@ -73,10 +78,10 @@
 @keyframes avatar-glow-pulse {
   0%,
   100% {
-    box-shadow: 0 0 0 0 rgba(99, 102, 241, 0.35);
+    box-shadow: 0 0 0 0 rgb(var(--accent-500) / 0.35);
   }
   50% {
-    box-shadow: 0 0 0 14px rgba(99, 102, 241, 0);
+    box-shadow: 0 0 0 14px rgb(var(--accent-500) / 0);
   }
 }
 
@@ -87,7 +92,7 @@
 @media (prefers-reduced-motion: reduce) {
   .avatar-glow:hover {
     animation: none;
-    box-shadow: 0 0 0 6px rgba(99, 102, 241, 0.25);
+    box-shadow: 0 0 0 6px rgb(var(--accent-500) / 0.25);
   }
 }
 
@@ -105,6 +110,21 @@
   * {
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
+  }
+
+  /* Colors must switch instantly when the theme is forced to light for printing.
+     PDF viewers draw box shadows as grey rectangles with square corners. */
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    box-shadow: none !important;
+  }
+
+  /* Gradient-clipped text comes out as a solid bar in PDF viewers. */
+  .bg-clip-text {
+    background-image: none !important;
+    color: rgb(var(--accent-600)) !important;
   }
 
   .no-print {

@@ -96,6 +96,8 @@ const personJsonLd = {
     <script type="application/ld+json" set:html={JSON.stringify(personJsonLd)} />
     <script is:inline>
       (function () {
+        const palette = localStorage.getItem('palette');
+        if (palette) document.documentElement.dataset.palette = palette;
         const stored = localStorage.getItem('theme');
         const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
         if (stored === 'dark' || (!stored && prefersDark)) {
@@ -114,6 +116,19 @@ const personJsonLd = {
     <div id="scroll-progress" class="no-print"></div>
     <slot />
     <script>
+      // Print in light mode from any entry point (button, Cmd+P, browser menu).
+      let restoreDarkAfterPrint = false;
+      window.addEventListener('beforeprint', () => {
+        const root = document.documentElement;
+        if (!root.classList.contains('dark')) return;
+        restoreDarkAfterPrint = true;
+        root.classList.remove('dark');
+      });
+      window.addEventListener('afterprint', () => {
+        if (restoreDarkAfterPrint) document.documentElement.classList.add('dark');
+        restoreDarkAfterPrint = false;
+      });
+
       const progressBar = document.getElementById('scroll-progress');
       if (progressBar) {
         const updateProgress = () => {
@@ -204,7 +219,8 @@ const personJsonLd = {
               }
             }
           },
-          { threshold: 0.15 },
+          // threshold 0: a ratio would leave sections taller than the viewport hidden.
+          { threshold: 0, rootMargin: '0px 0px -10% 0px' },
         );
         revealSections.forEach((section) => {
           section.classList.add('reveal');

@@ -1,6 +1,7 @@
 ---
 import LanguageSwitcher from './LanguageSwitcher.astro';
 import DownloadButton from './DownloadButton.astro';
+import PaletteSwitcher from './PaletteSwitcher.astro';
 import ThemeToggle from './ThemeToggle.astro';
 import type { Lang } from '../i18n/langs';
 import type { CvData } from '../content/cv.schema';
@@ -13,26 +14,83 @@ interface Props {
 
 const { lang, ui, name } = Astro.props;
 ---
-<header class="no-print sticky top-0 z-10 flex flex-wrap items-center justify-between gap-4 border-b border-slate-200 bg-white/90 px-6 py-4 backdrop-blur dark:border-slate-800 dark:bg-slate-900/90">
-  <span class="font-semibold text-slate-900 dark:text-slate-100">{name}</span>
-  <nav id="main-nav" class="relative flex flex-wrap gap-4 text-sm text-slate-600 dark:text-slate-400">
-    <span
-      id="nav-indicator"
-      class="pointer-events-none absolute left-0 top-0 h-0.5 w-0 rounded-full bg-gradient-to-r from-indigo-500 to-violet-500 opacity-0 transition-all duration-300 ease-out motion-reduce:transition-none"
-      aria-hidden="true"
-    ></span>
-    <a href="#about" class="transition-colors hover:text-indigo-600 dark:hover:text-indigo-400">{ui.nav.about}</a>
-    <a href="#skills" class="transition-colors hover:text-indigo-600 dark:hover:text-indigo-400">{ui.nav.skills}</a>
-    <a href="#experience" class="transition-colors hover:text-indigo-600 dark:hover:text-indigo-400">{ui.nav.experience}</a>
-    <a href="#projects" class="transition-colors hover:text-indigo-600 dark:hover:text-indigo-400">{ui.nav.projects}</a>
-    <a href="#education" class="transition-colors hover:text-indigo-600 dark:hover:text-indigo-400">{ui.nav.education}</a>
-    <a href="#certifications" class="transition-colors hover:text-indigo-600 dark:hover:text-indigo-400">{ui.nav.certifications}</a>
-    <a href="#languages" class="transition-colors hover:text-indigo-600 dark:hover:text-indigo-400">{ui.nav.languages}</a>
-    <a href="#contact" class="transition-colors hover:text-indigo-600 dark:hover:text-indigo-400">{ui.nav.contact}</a>
-  </nav>
-  <div class="flex items-center gap-4">
-    <ThemeToggle label={ui.toggleTheme} />
-    <LanguageSwitcher current={lang} />
-    <DownloadButton label={ui.downloadCta} />
+<header id="site-header" class="no-print sticky top-0 z-[45] flex items-center gap-3 border-b border-slate-200 bg-white/90 px-4 py-3 backdrop-blur lg:flex-wrap lg:justify-between lg:gap-4 lg:px-6 lg:py-4 dark:border-slate-800 dark:bg-slate-900/90">
+  <span class="mr-auto min-w-0 truncate font-semibold text-slate-900 lg:mr-0 dark:text-slate-100">{name}</span>
+  <!-- Dropdown panel below lg; from lg its children join the header row. -->
+  <div id="header-menu" class="absolute inset-x-0 top-full hidden flex-col gap-2 border-b border-slate-200 bg-white px-4 py-3 shadow-lg lg:contents dark:border-slate-800 dark:bg-slate-900">
+    <nav id="main-nav" class="relative grid grid-cols-2 gap-x-4 text-sm text-slate-600 lg:flex lg:flex-wrap lg:gap-4 dark:text-slate-400">
+      <span
+        id="nav-indicator"
+        class="pointer-events-none absolute left-0 top-0 hidden h-0.5 w-0 rounded-full bg-gradient-to-r from-indigo-500 to-violet-500 opacity-0 transition-all duration-300 ease-out motion-reduce:transition-none lg:block"
+        aria-hidden="true"
+      ></span>
+      <a href="#about" class="flex min-h-11 items-center transition-colors hover:text-indigo-600 lg:block lg:min-h-0 dark:hover:text-indigo-400">{ui.nav.about}</a>
+      <a href="#skills" class="flex min-h-11 items-center transition-colors hover:text-indigo-600 lg:block lg:min-h-0 dark:hover:text-indigo-400">{ui.nav.skills}</a>
+      <a href="#experience" class="flex min-h-11 items-center transition-colors hover:text-indigo-600 lg:block lg:min-h-0 dark:hover:text-indigo-400">{ui.nav.experience}</a>
+      <a href="#projects" class="flex min-h-11 items-center transition-colors hover:text-indigo-600 lg:block lg:min-h-0 dark:hover:text-indigo-400">{ui.nav.projects}</a>
+      <a href="#education" class="flex min-h-11 items-center transition-colors hover:text-indigo-600 lg:block lg:min-h-0 dark:hover:text-indigo-400">{ui.nav.education}</a>
+      <a href="#certifications" class="flex min-h-11 items-center transition-colors hover:text-indigo-600 lg:block lg:min-h-0 dark:hover:text-indigo-400">{ui.nav.certifications}</a>
+      <a href="#languages" class="flex min-h-11 items-center transition-colors hover:text-indigo-600 lg:block lg:min-h-0 dark:hover:text-indigo-400">{ui.nav.languages}</a>
+      <a href="#contact" class="flex min-h-11 items-center transition-colors hover:text-indigo-600 lg:block lg:min-h-0 dark:hover:text-indigo-400">{ui.nav.contact}</a>
+    </nav>
+    <div class="order-first flex items-center gap-4 lg:order-none">
+      <ThemeToggle label={ui.toggleTheme} />
+      <PaletteSwitcher label={ui.palette} names={ui.paletteNames} />
+      <LanguageSwitcher current={lang} />
+    </div>
   </div>
+  <DownloadButton label={ui.downloadCta} />
+  <button
+    id="menu-toggle"
+    type="button"
+    aria-label={ui.menu}
+    aria-expanded="false"
+    aria-controls="header-menu"
+    class="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-md border border-slate-200 text-slate-600 lg:hidden dark:border-slate-700 dark:text-slate-300"
+  >
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" class="h-5 w-5" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" /></svg>
+  </button>
 </header>
+
+<script>
+  const header = document.getElementById('site-header');
+  const menu = document.getElementById('header-menu');
+  const toggle = document.getElementById('menu-toggle');
+
+  if (header && menu && toggle) {
+    const setOpen = (open: boolean) => {
+      menu.classList.toggle('hidden', !open);
+      menu.classList.toggle('flex', open);
+      toggle.setAttribute('aria-expanded', String(open));
+    };
+    const isOpen = () => toggle.getAttribute('aria-expanded') === 'true';
+
+    toggle.addEventListener('click', (event) => {
+      setOpen(!isOpen());
+      // detail 0 means keyboard activation: the menu comes earlier in the tab order, so move into it.
+      if (isOpen() && event.detail === 0) menu.querySelector<HTMLAnchorElement>('nav a')?.focus();
+    });
+    header.addEventListener('focusout', (event) => {
+      const next = event.relatedTarget as Node | null;
+      if (isOpen() && next && !header.contains(next)) setOpen(false);
+    });
+    window.matchMedia('(min-width: 1024px)').addEventListener('change', (event) => {
+      if (event.matches) setOpen(false);
+    });
+    menu.addEventListener('click', (event) => {
+      if ((event.target as Element).closest('a')) setOpen(false);
+    });
+    document.addEventListener('click', (event) => {
+      if (isOpen() && !header.contains(event.target as Node)) setOpen(false);
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key !== 'Escape' || !isOpen()) return;
+      setOpen(false);
+      toggle.focus();
+    });
+
+    new ResizeObserver(() => {
+      document.documentElement.style.scrollPaddingTop = `${header.offsetHeight}px`;
+    }).observe(header);
+  }
+</script>

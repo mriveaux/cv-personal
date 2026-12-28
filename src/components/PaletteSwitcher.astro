@@ -1,0 +1,64 @@
+---
+interface Props {
+  label: string;
+  names: Record<'terracotta' | 'teal' | 'blue' | 'indigo', string>;
+}
+
+const { label, names } = Astro.props;
+
+// Fixed swatches: each option shows its own color whatever palette is active.
+const options = [
+  { id: 'terracotta', swatch: 'bg-[#9a3412]' },
+  { id: 'teal', swatch: 'bg-[#0f766e]' },
+  { id: 'blue', swatch: 'bg-[#1d4ed8]' },
+  { id: 'indigo', swatch: 'bg-[#4f46e5]' },
+] as const;
+---
+<details id="palette-switcher" class="relative text-sm">
+  <summary aria-label={label} title={label} class="flex h-11 w-11 cursor-pointer list-none items-center justify-center rounded-full border border-slate-200 marker:content-none hover:border-indigo-300 lg:h-9 lg:w-9 dark:border-slate-700 dark:hover:border-indigo-700">
+    <span class="h-4 w-4 rounded-full bg-indigo-600 dark:bg-indigo-400" aria-hidden="true"></span>
+  </summary>
+  <ul class="absolute left-0 z-20 mt-2 min-w-40 rounded-md border border-slate-200 bg-white py-1 shadow-lg lg:left-auto lg:right-0 dark:border-slate-700 dark:bg-slate-900">
+    {options.map((option) => (
+      <li>
+        <button type="button" data-palette-option={option.id} aria-pressed="false" class="flex w-full items-center gap-2 px-3 py-2.5 text-slate-600 hover:bg-slate-50 aria-pressed:font-semibold aria-pressed:text-indigo-600 lg:py-1.5 dark:text-slate-400 dark:hover:bg-slate-800 dark:aria-pressed:text-indigo-400">
+          <span class={`h-3.5 w-3.5 shrink-0 rounded-full ${option.swatch}`} aria-hidden="true"></span>
+          {names[option.id]}
+        </button>
+      </li>
+    ))}
+  </ul>
+</details>
+
+<script>
+  const switcher = document.querySelector<HTMLDetailsElement>('#palette-switcher');
+
+  if (switcher) {
+    const buttons = switcher.querySelectorAll<HTMLButtonElement>('[data-palette-option]');
+    const mark = (palette: string) =>
+      buttons.forEach((button) => button.setAttribute('aria-pressed', String(button.dataset.paletteOption === palette)));
+
+    mark(document.documentElement.dataset.palette ?? 'terracotta');
+
+    buttons.forEach((button) =>
+      button.addEventListener('click', () => {
+        const palette = button.dataset.paletteOption!;
+        document.documentElement.dataset.palette = palette;
+        try {
+          localStorage.setItem('palette', palette);
+        } catch {
+          // Storage blocked: the choice lasts until the page is reloaded.
+        }
+        mark(palette);
+        switcher.open = false;
+        switcher.querySelector('summary')?.focus();
+      }),
+    );
+    document.addEventListener('click', (event) => {
+      if (!switcher.contains(event.target as Node)) switcher.open = false;
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') switcher.open = false;
+    });
+  }
+</script>
