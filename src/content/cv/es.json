@@ -2,7 +2,8 @@
   "hero": {
     "name": "Miguel Díaz Riveaux",
     "title": "Software Engineer · Forward Deployed Engineer",
-    "location": "Madrid, España"
+    "location": "Madrid, España",
+    "tagline": "Plataforma en 8 países · agentes de IA y MCP"
   },
   "about": "Con más de una década de experiencia en el sector tecnológico, me especializo en el desarrollo de software a medida que impulsa la eficiencia operativa. He liderado proyectos de implementación de sistemas de gestión (ERP, CRM), así como el desarrollo de plataformas web, obteniendo siempre resultados alineados a los objetivos del cliente. Mi enfoque autodidacta y mi compromiso con la mejora continua me han permitido mantenerme actualizado en las últimas tendencias tecnológicas. Durante más de 5 años como freelance en Cuba, colaboré con empresas locales para digitalizar procesos clave en áreas como contabilidad, inventarios, logística y recursos humanos. Hoy mi trabajo se acerca al perfil de Forward Deployed Engineer: adapto la plataforma de Flexibleplaces a las necesidades de marcas en 8 países y desarrollo agentes de IA y conectores MCP. Creo firmemente en el trabajo en equipo, la disciplina técnica y la entrega de valor real en cada proyecto.",
   "experience": [
@@ -106,6 +107,7 @@
   ],
   "skills": {
     "categories": [
+      { "name": "IA y agentes", "items": ["Agentes de IA", "MCP", "Claude", "ChatGPT", "OpenCode"] },
       { "name": "Frontend", "items": ["JavaScript", "TypeScript", "Vue.js", "Angular", "jQuery", "ExtJS", "HTML", "CSS/SASS", "Bootstrap", "TailwindCSS"] },
       { "name": "Backend", "items": ["Java", "Spring Framework", "C#", "ASP.NET MVC", "PHP", "Laravel", "Symfony", "Doctrine", "Node.js", "NestJS"] },
       { "name": "Bases de datos", "items": ["SQL", "MySQL/MariaDB", "PostgreSQL (PL/pgSQL & GIS)", "MongoDB", "SQLite", "NoSQL"] },
@@ -139,9 +141,9 @@
     { "name": "Contabilidad financiera", "provider": "XETID", "year": "2014" }
   ],
   "languages": [
-    { "name": "Español", "level": "Nativo", "levelValue": 4.25, "code": "es" },
-    { "name": "Inglés", "level": "C1", "levelValue": 2.75, "code": "en" },
-    { "name": "Francés", "level": "B1", "levelValue": 1.5, "code": "fr" }
+    { "name": "Español", "level": "Nativo", "code": "es" },
+    { "name": "Inglés", "level": "C1", "code": "en" },
+    { "name": "Francés", "level": "B1", "code": "fr" }
   ],
   "contact": {
     "email": "mdriveaux2015@gmail.com",
@@ -154,6 +156,8 @@
     "downloadCta": "Descargar CV",
     "toggleTheme": "Cambiar tema",
     "menu": "Menú",
+    "emailLabel": "Correo",
+    "emailCopied": "Correo copiado",
     "palette": "Paleta de color",
     "paletteNames": {"terracotta": "Terracota", "teal": "Petróleo", "blue": "Azul tinta", "indigo": "Índigo"},
     "scrollToTop": "Volver arriba",

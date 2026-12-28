@@ -2,7 +2,8 @@
   "hero": {
     "name": "Miguel Díaz Riveaux",
     "title": "Software Engineer · Forward Deployed Engineer",
-    "location": "Madrid, Spanien"
+    "location": "Madrid, Spanien",
+    "tagline": "Plattform in 8 Ländern · KI-Agenten und MCP"
   },
   "about": "Mit mehr als einem Jahrzehnt Erfahrung in der Technologiebranche habe ich mich auf die Entwicklung maßgeschneiderter Software spezialisiert, die die betriebliche Effizienz steigert. Ich habe Projekte zur Implementierung von Managementsystemen (ERP, CRM) sowie die Entwicklung von Webplattformen geleitet und dabei stets Ergebnisse erzielt, die den Zielen der Kunden entsprechen. Mein autodidaktischer Ansatz und mein Engagement für kontinuierliche Verbesserung haben es mir ermöglicht, stets über die neuesten Technologietrends informiert zu bleiben. Während mehr als 5 Jahren als Freelancer in Kuba habe ich mit lokalen Unternehmen zusammengearbeitet, um Schlüsselprozesse in Bereichen wie Buchhaltung, Lagerhaltung, Logistik und Personalwesen zu digitalisieren. Heute entspricht meine Arbeit weitgehend dem Profil eines Forward Deployed Engineer: Ich passe die Plattform von Flexibleplaces an die Bedürfnisse von Marken in 8 Ländern an und entwickle KI-Agenten und MCP-Konnektoren. Ich glaube fest an Teamarbeit, technische Disziplin und die Lieferung von echtem Mehrwert in jedem Projekt.",
   "experience": [
@@ -106,6 +107,7 @@
   ],
   "skills": {
     "categories": [
+      { "name": "KI & Agenten", "items": ["KI-Agenten", "MCP", "Claude", "ChatGPT", "OpenCode"] },
       { "name": "Frontend", "items": ["JavaScript", "TypeScript", "Vue.js", "Angular", "jQuery", "ExtJS", "HTML", "CSS/SASS", "Bootstrap", "TailwindCSS"] },
       { "name": "Backend", "items": ["Java", "Spring Framework", "C#", "ASP.NET MVC", "PHP", "Laravel", "Symfony", "Doctrine", "Node.js", "NestJS"] },
       { "name": "Datenbanken", "items": ["SQL", "MySQL/MariaDB", "PostgreSQL (PL/pgSQL & GIS)", "MongoDB", "SQLite", "NoSQL"] },
@@ -139,9 +141,9 @@
     { "name": "Finanzbuchhaltung", "provider": "XETID", "year": "2014" }
   ],
   "languages": [
-    { "name": "Spanisch", "level": "Muttersprache", "levelValue": 4.25, "code": "es" },
-    { "name": "Englisch", "level": "C1", "levelValue": 2.75, "code": "en" },
-    { "name": "Französisch", "level": "B1", "levelValue": 1.5, "code": "fr" }
+    { "name": "Spanisch", "level": "Muttersprache", "code": "es" },
+    { "name": "Englisch", "level": "C1", "code": "en" },
+    { "name": "Französisch", "level": "B1", "code": "fr" }
   ],
   "contact": {
     "email": "mdriveaux2015@gmail.com",
@@ -154,6 +156,8 @@
     "downloadCta": "Lebenslauf herunterladen",
     "toggleTheme": "Thema wechseln",
     "menu": "Menü",
+    "emailLabel": "E-Mail",
+    "emailCopied": "E-Mail kopiert",
     "palette": "Farbpalette",
     "paletteNames": {"terracotta": "Terrakotta", "teal": "Petrol", "blue": "Tintenblau", "indigo": "Indigo"},
     "scrollToTop": "Nach oben",

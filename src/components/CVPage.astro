@@ -71,10 +71,10 @@ const worksFor = { name: currentJob.company, url: currentJob.url };
 >
   <Header lang={lang} ui={cv.ui} name={cv.hero.name} />
   <main id="main-content">
-    <Hero hero={cv.hero} />
+    <Hero hero={cv.hero} contact={cv.contact} emailLabel={cv.ui.emailLabel} />
     <About title={cv.ui.sectionTitles.about} about={cv.about} />
-    <Skills title={cv.ui.sectionTitles.skills} skills={cv.skills} />
     <Experience title={cv.ui.sectionTitles.experience} items={cv.experience} stackLabel={cv.ui.stackLabel} />
+    <Skills title={cv.ui.sectionTitles.skills} skills={cv.skills} />
     <Projects title={cv.ui.sectionTitles.projects} items={cv.featuredProjects} />
     <Education title={cv.ui.sectionTitles.education} items={cv.education} />
     <Certifications
@@ -86,7 +86,7 @@ const worksFor = { name: currentJob.company, url: currentJob.url };
       coursesTitle={cv.ui.sectionTitles.courses}
     />
     <Languages title={cv.ui.sectionTitles.languages} items={cv.languages} />
-    <Contact title={cv.ui.sectionTitles.contact} contact={cv.contact} cloudflareUrl={workersUrl} githubPagesUrl={canonicalUrl} githubActivity={cv.ui.githubActivity} gitlabActivity={cv.ui.gitlabActivity} />
+    <Contact title={cv.ui.sectionTitles.contact} contact={cv.contact} cloudflareUrl={workersUrl} githubPagesUrl={canonicalUrl} emailCopied={cv.ui.emailCopied} githubActivity={cv.ui.githubActivity} gitlabActivity={cv.ui.gitlabActivity} />
   </main>
   <Footer name={cv.hero.name} />
   <CookieConsent ui={cv.ui.cookieConsent} />

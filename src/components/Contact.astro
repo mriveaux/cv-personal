@@ -8,11 +8,12 @@ interface Props {
   contact: CvData['contact'];
   cloudflareUrl: string;
   githubPagesUrl: string;
+  emailCopied: string;
   githubActivity: string;
   gitlabActivity: string;
 }
 
-const { title, contact, cloudflareUrl, githubPagesUrl, githubActivity, gitlabActivity } = Astro.props;
+const { title, contact, cloudflareUrl, githubPagesUrl, emailCopied, githubActivity, gitlabActivity } = Astro.props;
 
 const stripProtocol = (url: string) => url.replace(/^https?:\/\//, '').replace(/\/$/, '');
 
@@ -32,6 +33,7 @@ const chipClass =
     <SectionIcon name="mail" />
     {title}
   </h2>
+  <p id="copy-email-status" class="sr-only" role="status" data-message={emailCopied}></p>
   <ul class="flex flex-wrap gap-2 text-slate-700 dark:text-slate-300">
     <li class="stagger-item" style="--stagger-index: 0">
       <button type="button" id="copy-email-btn" data-email={contact.email} class:list={[chipClass, 'cursor-pointer']}>
@@ -91,12 +93,15 @@ const chipClass =
       mailIcon.classList.add('opacity-0');
       checkIcon.classList.remove('opacity-0');
       btn.classList.add('copy-success');
+      const status = document.getElementById('copy-email-status');
+      if (status) status.textContent = status.dataset.message ?? '';
 
       clearTimeout(timeoutId);
       timeoutId = window.setTimeout(() => {
         mailIcon.classList.remove('opacity-0');
         checkIcon.classList.add('opacity-0');
         btn.classList.remove('copy-success');
+        if (status) status.textContent = '';
       }, 1500);
     });
   }

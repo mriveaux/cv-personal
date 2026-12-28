@@ -134,7 +134,7 @@ const personJsonLd = {
         const updateProgress = () => {
           const scrollable = document.documentElement.scrollHeight - window.innerHeight;
           const progress = scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0;
-          progressBar.style.width = `${progress}%`;
+          progressBar.style.transform = `scaleX(${progress / 100})`;
         };
         window.addEventListener('scroll', updateProgress, { passive: true });
         window.addEventListener('resize', updateProgress);
@@ -149,11 +149,13 @@ const personJsonLd = {
       const navIndicator = document.getElementById('nav-indicator');
 
       const positionNavIndicator = (link: HTMLAnchorElement | undefined) => {
-        if (!navIndicator || !link) return;
+        if (!navIndicator) return;
+        if (!link) {
+          navIndicator.style.opacity = '0';
+          return;
+        }
         navIndicator.style.opacity = '1';
-        navIndicator.style.width = `${link.offsetWidth}px`;
-        navIndicator.style.left = `${link.offsetLeft}px`;
-        navIndicator.style.top = `${link.offsetTop + link.offsetHeight + 2}px`;
+        navIndicator.style.transform = `translate(${link.offsetLeft}px, ${link.offsetTop + link.offsetHeight + 2}px) scaleX(${link.offsetWidth})`;
       };
 
       const setActiveLink = (id: string | null) => {
@@ -202,6 +204,15 @@ const personJsonLd = {
           }
         };
         window.addEventListener('scroll', checkAtBottom, { passive: true });
+        // Back on the hero no section is current.
+        window.addEventListener(
+          'scroll',
+          () => {
+            if (Date.now() < suppressObserverUntil) return;
+            if (sections[0].getBoundingClientRect().top > window.innerHeight * 0.55) setActiveLink(null);
+          },
+          { passive: true },
+        );
         checkAtBottom();
       }
 

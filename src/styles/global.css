@@ -13,30 +13,24 @@ html {
   }
 }
 
-.lang-dot-partial {
-  background: linear-gradient(90deg, rgb(var(--accent-500)) var(--fill, 50%), rgb(226 232 240) var(--fill, 50%));
-}
-
-.dark .lang-dot-partial {
-  background: linear-gradient(90deg, rgb(var(--accent-400)) var(--fill, 50%), rgb(51 65 85) var(--fill, 50%));
-}
-
 #scroll-progress {
   position: fixed;
   top: 0;
   left: 0;
   z-index: 50;
   height: 3px;
-  width: 0%;
+  width: 100%;
+  transform: scaleX(0);
+  transform-origin: left;
   background-image: linear-gradient(to right, rgb(var(--accent-500)), rgb(var(--accent2-500)));
 }
 
 .reveal {
   opacity: 0;
-  transform: translateY(16px);
+  transform: translateY(8px);
   transition:
-    opacity 0.6s ease-out,
-    transform 0.6s ease-out;
+    opacity 0.3s ease-out,
+    transform 0.3s ease-out;
 }
 
 .reveal-visible {
@@ -48,8 +42,8 @@ html {
   opacity: 0;
   translate: 0 10px;
   transition:
-    opacity 0.45s ease-out calc(var(--stagger-index, 0) * 60ms),
-    translate 0.45s ease-out calc(var(--stagger-index, 0) * 60ms),
+    opacity 0.25s ease-out calc(min(var(--stagger-index, 0), 6) * 35ms),
+    translate 0.25s ease-out calc(min(var(--stagger-index, 0), 6) * 35ms),
     transform 0.2s ease-out,
     box-shadow 0.2s ease-out,
     border-color 0.2s ease-out,
@@ -72,6 +66,13 @@ html {
     opacity: 1;
     translate: none;
     transition: none;
+  }
+}
+
+/* Press feedback for everything that can be pressed. */
+@media (prefers-reduced-motion: no-preference) {
+  :is(button, summary, #hero a, #contact a):active {
+    scale: 0.97;
   }
 }
 

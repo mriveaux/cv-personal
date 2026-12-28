@@ -54,6 +54,10 @@ const options = [
         switcher.querySelector('summary')?.focus();
       }),
     );
+    switcher.addEventListener('focusout', (event) => {
+      const next = event.relatedTarget as Node | null;
+      if (next && !switcher.contains(next)) switcher.open = false;
+    });
     document.addEventListener('click', (event) => {
       if (!switcher.contains(event.target as Node)) switcher.open = false;
     });

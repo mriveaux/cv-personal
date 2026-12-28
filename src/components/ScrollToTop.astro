@@ -13,7 +13,7 @@ const { label } = Astro.props;
   aria-label={label}
   aria-hidden="true"
   tabindex="-1"
-  class="no-print pointer-events-none fixed bottom-6 right-6 z-40 flex h-11 w-11 items-center justify-center rounded-full bg-gradient-to-r from-indigo-600 to-violet-600 text-white opacity-0 shadow-lg transition-all duration-300 hover:opacity-90 hover:shadow-xl"
+  class="no-print pointer-events-none fixed bottom-6 right-6 z-40 flex h-11 w-11 items-center justify-center rounded-full bg-gradient-to-r from-indigo-600 to-violet-600 text-white opacity-0 shadow-lg transition-[opacity,box-shadow] duration-200 hover:opacity-90 hover:shadow-xl"
 >
   <Icon name="arrow-up" class="h-5 w-5" />
 </button>
@@ -34,7 +34,8 @@ const { label } = Astro.props;
     updateVisibility();
 
     button.addEventListener('click', () => {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      // No explicit behavior: the CSS scroll-behavior already honors reduced motion.
+      window.scrollTo({ top: 0 });
     });
   }
 </script>

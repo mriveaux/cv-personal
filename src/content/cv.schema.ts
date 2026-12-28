@@ -34,7 +34,6 @@ const educationEntry = z.object({
 const languageEntry = z.object({
   name: z.string(),
   level: z.string(),
-  levelValue: z.number().min(1).max(5),
   code: z.enum(['es', 'en', 'ca', 'pt', 'fr', 'de']).optional(),
 });
 
@@ -79,6 +78,7 @@ export const cvSchema = z.object({
     name: z.string(),
     title: z.string(),
     location: z.string(),
+    tagline: z.string(),
   }),
   about: z.string(),
   experience: z.array(experienceEntry),
@@ -103,6 +103,8 @@ export const cvSchema = z.object({
     sectionTitles: navLabels,
     toggleTheme: z.string(),
     menu: z.string(),
+    emailLabel: z.string(),
+    emailCopied: z.string(),
     palette: z.string(),
     paletteNames: z.object({ terracotta: z.string(), teal: z.string(), blue: z.string(), indigo: z.string() }),
     scrollToTop: z.string(),

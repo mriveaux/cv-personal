@@ -35,6 +35,8 @@ const themed = (name) =>
 export default {
   content: ['./src/**/*.{astro,html,js,ts}'],
   darkMode: 'class',
+  // Hover styles only on devices that can hover, so they never stick after a tap.
+  future: { hoverOnlyWhenSupported: true },
   theme: {
     extend: {
       colors: { indigo: themed('accent'), violet: themed('accent2') },
